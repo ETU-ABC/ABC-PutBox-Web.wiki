@@ -1,4 +1,4 @@
-# Welcome to the ABC-PutBox-Android wiki!
+# Welcome to the ABC-PutBox-Web wiki!
 
 ### We are a team from TOBB University of Economics and Technology.
 
