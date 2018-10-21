@@ -6,7 +6,7 @@
 ***
 
 
-We design an app for your **lovely **photos, which you can:
+We design an app for your **lovely** photos, which you can:
 
 * Create a **private account** of yours.
 * Create **albums** full with your unforgettable memories.
